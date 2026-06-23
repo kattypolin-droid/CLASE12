@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+
+body{
+    background-color: #f3f5f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.tarjeta{
+    width: 320px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,.15);
+}
+
+.tarjeta h3{
+    color: #555;
+    margin-bottom: 30px;
+    font-size: 22px;
+}
+
+.dato{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.linea{
+    width: 3px;
+    height: 90px;
+    background: #808080;
+}
+
+.dato h1{
+    color: #628fcf;
+    font-size: 50px;
+    margin-bottom: 8px;
+}
+
+.dato p{
+    color: #8b8989;
+    font-size: 13px;
+  
+}
+
+.texto{
+    margin-top: 35px;
+    color: #080808;
+    line-height: 1.5;
+    font-size: 14px;
+}
+
+button{
+    width: 100%;
+    margin-top: 30px;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: #552a0c;
+    color: white;
+    font-size: 16px;
+}
+
+button:hover{
+    background: #a35924;
+    
+}
+button:active{
+    transform: scale(0.8);
+
+}
+
